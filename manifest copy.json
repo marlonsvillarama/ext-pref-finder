@@ -1,0 +1,49 @@
+{
+    "action": {
+        "default_icon": {
+            "128": "assets/broccoli.png",
+            "48": "assets/broccoli.png",
+            "16": "assets/broccoli.png"
+        },
+        "default_title": "NetSuite Parameter Finder"
+    },
+    "background": {
+        "service_worker": "scripts/background.js"
+    },
+    "commands": {
+        "_execute_action": {
+            "suggested_key": {
+                "default": "Ctrl+Shift+Y",
+                "mac": "Command+Shift+Y"
+            },
+            "description": "Open the NetSuite Parameter Finder"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": [ "https://*.app.netsuite.com/*" ],
+            "js": [ "scripts/document_start.js" ],
+            "run_at": "document_start"
+        },
+        {
+            "matches": [ "https://*.app.netsuite.com/*" ],
+            "js": [ "scripts/document_end.js" ],
+            "run_at": "document_end"
+        }
+    ],
+    "description": "Allows NetSuite Administrators to see the source scripts of custom Company and User Preferences.",
+    "host_permissions": [ "https://*.app.netsuite.com/*" ],
+    "manifest_version": 3,
+    "name": "NetSuite Parameter Finder",
+    "permissions": [ "activeTab", "contextMenus", "scripting", "sidePanel", "storage", "tabs" ],
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    },
+    "version": "0.1",
+    "web_accessible_resources": [
+        {
+            "resources": [ "scripts/init_prefs.js", "scripts/sidepanel.js" ],
+            "matches" : [ "https://*.app.netsuite.com/*" ]
+        }
+    ]
+}

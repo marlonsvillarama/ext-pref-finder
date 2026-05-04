@@ -1,0 +1,26 @@
+header {
+    display: flex;
+    align-items: start;
+    gap: 0.5rem;
+}
+
+header > img {
+    width: 2.5rem;
+    height: auto;
+}
+
+header > .header-title {
+    display: grid;
+    gap: 0.125rem;
+}
+
+header h1 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1;
+}
+
+header p {
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+}

@@ -1,0 +1,72 @@
+#prefs {
+    display: grid;
+    padding: 0.5rem 0;
+    gap: 0.5rem;
+}
+
+#prefs > .item {
+    padding: 0.5rem 0.75rem;
+    background-color: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: 0.25rem;
+    margin-right: 0.25rem;
+    transition: all 150ms ease-in-out;
+    font-size: 0.875rem;
+    display: grid;
+    gap: 0;
+}
+
+#prefs > .item:hover {
+    box-shadow: rgba(149, 157, 165, 0.2) 0 8px 24px;
+}
+
+#prefs > .item > .item-name {
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+#prefs > .item > .item-id {
+    color: var(--muted-foreground);
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+#prefs .script {
+    display: grid;
+    gap: 0;
+    align-items: first baseline;
+    position: relative;
+    margin: 1rem 0 0 0;
+    padding-left: 1.5rem;
+}
+
+#prefs .script > img {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#prefs .script-name {
+    color: var(--horizon-blue);
+    font-weight: 700;
+}
+
+#prefs .script-name:hover {
+    color: var(--ocean-core);
+}
+
+#prefs .script-details {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+#prefs .script-type {
+    color: var(--muted-foreground);
+}
+
+#prefs .script-id {
+    opacity: 0.75;
+    font-weight: 600;
+}

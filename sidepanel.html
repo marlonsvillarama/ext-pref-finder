@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetSuite Preference Finder v.0.4</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap">
+    <link rel="stylesheet" href="/style/reset.css">
+    <link rel="stylesheet" href="/style/content.css">
+    <link rel="stylesheet" href="/style/header.css">
+    <link rel="stylesheet" href="/style/main.css">
+    <link rel="stylesheet" href="/style/prefs.css">
+</head>
+<body>
+    <header>
+        <img src="assets/broccoli.png" alt="Eat your vegetables">
+        <div class="header-title">
+            <h1>NetSuite Preference Finder v.0.4</h1>
+            <p>Eat your vegetables</p>
+        </div>
+    </header>
+
+    <main>
+        <div id="empty-panel">
+            <div>
+                <div>
+                    <span class="empty-title">Open either of the following:</span>
+                    <ul>
+                        <li>User Preferences</li>
+                        <li>Company Preferences</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div id="results-panel" style="display: none;">
+            <div>
+                <label for="pref-filter">Enter the <span id="pref-type">global</span> preference name or script ID</label>
+                <input type="text" name="pref-filter" id="pref-filter" placeholder="'Global Parameter' or 'custscript_something'...">
+            </div>
+            <div>
+                <div id="prefs"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="scripts/sidepanel.js" type="module"></script>
+</body>
+</html>
